@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition Game - Kids Zone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-child"></i>
+                <span>Kids Zone</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li class="dropdown">
+                    <a href="#"><i class="fas fa-book"></i> Learning <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="abc.html"><i class="fas fa-font"></i> ABC (Capital)</a></li>
+                        <li><a href="abc-small.html"><i class="fas fa-font"></i> abc (Small)</a></li>
+                        <li><a href="numbers.html"><i class="fas fa-sort-numeric-up"></i> 123 Numbers</a></li>
+                        <li><a href="tables.html"><i class="fas fa-table"></i> Tables</a></li>
+                        <li><a href="colors.html"><i class="fas fa-palette"></i> Colors</a></li>
+                        <li><a href="animals.html"><i class="fas fa-paw"></i> Animals</a></li>
+                        <li><a href="vegetables.html"><i class="fas fa-carrot"></i> Vegetables</a></li>
+                        <li><a href="days.html"><i class="fas fa-calendar-day"></i> Days of Week</a></li>
+                        <li><a href="months.html"><i class="fas fa-calendar-alt"></i> Months</a></li>
+                    </ul>
+                </li>
+                <li><a href="rhymes.html"><i class="fas fa-music"></i> Rhymes</a></li>
+                <li><a href="games.html" class="active"><i class="fas fa-gamepad"></i> Games</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Addition Game</h1>
+        <p>Add the numbers and type your answer!</p>
+    </header>
+
+    <!-- Game Content -->
+    <section class="content-section">
+        <div class="container">
+            <div id="addition-game" class="game-container">
+                <div class="score-board">
+                    <div class="score-item">
+                        <span>Score: <span id="score">0</span></span>
+                    </div>
+                    <div class="score-item">
+                        <span>Attempts: <span id="attempts">0</span></span>
+                    </div>
+                </div>
+
+                <div class="game-question">
+                    <span id="num1">5</span> + <span id="num2">3</span> = ?
+                </div>
+
+                <input type="number" id="answer" class="game-input" placeholder="?" autofocus>
+                
+                <br>
+                
+                <button onclick="checkAdditionAnswer()" class="game-btn">
+                    <i class="fas fa-check"></i> Check Answer
+                </button>
+
+                <div id="result" class="game-result"></div>
+
+                <button onclick="generateAdditionQuestion()" class="game-btn" style="background: linear-gradient(45deg, #AA96DA, #4ECDC4); margin-top: 10px;">
+                    <i class="fas fa-redo"></i> New Question
+                </button>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="games.html" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Back to Games
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-child"></i>
+                    <span>Kids Zone</span>
+                </div>
+                <p>Making learning fun and interactive for kids!</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="abc.html">Learn ABC</a></li>
+                    <li><a href="numbers.html">Learn 123</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Learning</h3>
+                <ul>
+                    <li><a href="colors.html">Colors</a></li>
+                    <li><a href="animals.html">Animals</a></li>
+                    <li><a href="rhymes.html">Nursery Rhymes</a></li>
+                    <li><a href="games.html">Games</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><i class="fas fa-envelope"></i> info@kidszone.com</li>
+                    <li><i class="fas fa-phone"></i> +1 234 567 890</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kids Zone. All Rights Reserved. Made with <i class="fas fa-heart"></i> for Kids!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
